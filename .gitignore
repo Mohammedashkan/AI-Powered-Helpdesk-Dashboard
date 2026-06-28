@@ -39,6 +39,9 @@ infrastructure/cdk.out
 infrastructure/.cdk.sticky
 infrastructure/*.ckpt.json
 
+# build artifacts
+build-output.txt
+
 # editors
 .vscode/*
 !.vscode/extensions.json
